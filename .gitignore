@@ -1,0 +1,23 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Intermediate files
+mr-*.json
+
+# Output files (keep structure but ignore contents)
+output/*.txt
+!output/.gitkeep
+

@@ -1,0 +1,4 @@
+The quick brown fox jumps over the lazy dog.
+The dog was lazy and the fox was quick.
+Brown is a color and quick is a speed.
+

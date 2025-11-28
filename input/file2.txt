@@ -1,0 +1,4 @@
+MapReduce is a programming model for processing large datasets.
+The model is inspired by map and reduce functions in functional programming.
+MapReduce allows parallel processing of data across multiple machines.
+
